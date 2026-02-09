@@ -1,0 +1,70 @@
+/* settings */
+
+.theme-section, .account-section {
+    padding-top: 20px;
+}
+
+label {
+    display: block;
+	margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #3498db;
+    color: #fff; /* Default text color */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s; /* Add color transition */
+	margin-top: 20px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Dark mode styles */
+
+.dark-mode #sidebar {
+    background-color: #333333a5;
+    color: #fff;
+}
+
+.dark-mode .main-skills.card {
+    background-color: #333333a5;
+    color: #fff;
+}
+
+.dark-mode #content {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+.dark-mode main {
+    background-color: rgba(23, 21, 21, 0.993);
+    color: #840505;
+}
+
+.dark-mode nav {
+    background-color: #292929;
+    color: #fff;
+}
+
+.dark-mode .profile {
+    border-color: #fff;
+}
+
+.dark-mode .side-menu a {
+    color: #fff;
+}
+
